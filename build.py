@@ -1,6 +1,6 @@
 HEAD = '<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#16402b"><title>%s</title><link rel="icon" href="img/icon.png"><link rel="stylesheet" href="style.css"></head><body>'
 NAV = '<header><nav><a class="brand" href="index.html"><img src="img/icon.png" alt="">Profe de Truco</a><a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a></nav></header>'
-FOOT = '<footer><img src="img/swords_01.png" alt=""><img src="img/clubs_01.png" alt=""><br>© 2026 Profe de Truco · <a href="soporte.html">Soporte</a> · <a href="privacidad.html">Privacidad</a></footer></body></html>'
+FOOT = '<footer><img src="img/swords_01.png" alt=""><img src="img/clubs_01.png" alt=""><br>© 2026 Profe de Truco · <a href="soporte.html">Soporte</a> · <a href="privacidad.html">Privacidad</a><br><small>Cartas: baraja española de Basquetteur (Wikimedia Commons), vectorizada por gjenkins20, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Convertidas a imagen y redimensionadas.</small></footer></body></html>'
 
 
 def page(name, title, body):
