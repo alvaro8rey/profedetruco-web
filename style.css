@@ -1,0 +1,4 @@
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 -apple-system,system-ui,sans-serif;background:#12301f;color:#f3ead2}
+main{max-width:720px;margin:0 auto;padding:40px 22px 80px}h1{font-family:Georgia,serif;font-size:2rem;margin:.2em 0}h2{font-family:Georgia,serif;margin-top:1.8em;color:#e3a83a}
+a{color:#e3a83a}nav{display:flex;gap:18px;flex-wrap:wrap;padding:18px 22px;max-width:720px;margin:0 auto}nav a{text-decoration:none;font-weight:600}
+.card{background:#1d4430;border-radius:14px;padding:18px 20px;margin:18px 0}footer{opacity:.6;font-size:.85rem;margin-top:48px}
